@@ -1,0 +1,55 @@
+/* Real2049 Rich Theme Overrides */
+:root {
+  /* Rich palette */
+  --tg-primary-color: #7C5CFF;      /* Electric indigo */
+  --tg-secondary-color: #0E0F1A;    /* Deep ink */
+  --tg-color-dark: #0A0B12;         /* Night slate */
+  --tg-heading-font-color: #F4F6FF; /* Soft white */
+  --tg-body-font-color: #B8C1D9;    /* Muted periwinkle */
+  --tg-border-1: rgba(124, 92, 255, 0.25);
+}
+
+/* Accents */
+.tg-btn-two:hover { background: var(--tg-primary-color); color: var(--tg-color-dark); }
+.section__title .title span { color: rgba(124, 92, 255, 0.35); }
+.banner__content .title span { color: rgba(124, 92, 255, 0.35); }
+.features__content .title span { color: rgba(124, 92, 255, 0.35); }
+.work__item .title span { color: rgba(124, 92, 255, 0.35); }
+.crypto__content .title span { color: rgba(124, 92, 255, 0.35); }
+.footer__content .title span { color: rgba(124, 92, 255, 0.35); }
+
+/* Cards & panels tint */
+.features__item,
+.features__item-two,
+.exchange__inner-wrap,
+.crypto__item,
+.faq__wrap .accordion-item,
+.team__item,
+.token__wrap,
+.token__wrap-inner {
+  background: linear-gradient(135deg, rgba(124, 92, 255, 0.10) 0%, rgba(14, 15, 26, 0.75) 100%) !important;
+  border-color: var(--tg-border-1) !important;
+}
+
+/* Header nav active underline */
+.tgmenu__navbar-wrap > ul > li > a::before { background: var(--tg-primary-color); }
+
+/* Marquee */
+.marquee__item { color: rgba(124, 92, 255, 0.35); }
+
+/* Roadmap headings */
+.roadmap__content .title { color: var(--tg-primary-color); }
+
+/* Links */
+a:hover { color: #A690FF; }
+
+
+/* Logo suffix styling */
+.logo-suffix {
+  display: inline-block;
+  margin-left: 8px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--tg-heading-font-color);
+}
+
