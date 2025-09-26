@@ -1,0 +1,72 @@
+/* Custom React-specific styles that complement the original CSS */
+
+/* Ensure smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom section dividers */
+.section-divider {
+  padding: 32px 0;
+}
+
+.section-divider span {
+  display: block;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--tg-primary-color), transparent);
+}
+
+/* Custom animations for React components */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Scrollbar styles to match original */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--tg-color-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--tg-primary-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--tg-color-yellow-light);
+}
+
+/* Selection styles using original colors */
+::selection {
+  background: var(--tg-primary-color);
+  color: var(--tg-color-dark);
+}
+
+/* Mobile menu visibility control */
+.tgmobile__menu {
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+}
+
+.tgmobile__menu.mobile-menu-visible {
+  transform: translateX(0);
+}
+
+.tgmobile__menu-backdrop {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.tgmobile__menu-backdrop.mobile-menu-visible {
+  opacity: 1;
+  visibility: visible;
+}
